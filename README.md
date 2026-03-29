@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Süleyman! 👋
 
-<!--
-**suleymanusel/suleymanusel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Technical Product Designer candidate** at Bolu Abant Izzet Baysal University. I am passionate about mechanical engineering, automotive design, and high-precision CAD modeling.
 
-Here are some ideas to get you started:
+### 🔧 Skills & Tools
+- **2D Drafting:** AutoCAD (Proficient)
+- **3D Modeling:** SolidWorks (In Progress)
+- **Technical Drawing:** Gear systems, mechanical components
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Current Focus
+- ⚙️ Developing my technical portfolio with real-world mechanical parts.
+- 🇩🇪 Studying **German** for global career opportunities.
+- 📐 Focusing on Gearbox and Power Transmission designs.
+
+### 📫 Connect with me
+- **LinkedIn:** [linkedin.com/in/suleyman-usel](https://www.linkedin.com/in/suleyman-usel)
+- **Email:** [suleymanusel00@gmail.com](mailto:suleymanusel00@gmail.com)
+
+### ⚡ Interests
+- 🏍️ Motorcycle Engineering & Mechanics
+- 🏋️ Discipline & Fitness
